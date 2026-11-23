@@ -1,51 +1,52 @@
 #version 330
+#extension GL_ARB_separate_shader_objects : require
 
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
-#moj_import <minecraft:fog.glsl>
-#moj_import <minecraft:sample_lightmap.glsl>
+#include <minecraft:fog.glsl>
+#include <minecraft:sample_lightmap.glsl>
 #endif
 
-#moj_import <minecraft:dynamictransforms.glsl>
-#moj_import <minecraft:projection.glsl>
-#moj_import <minecraft:globals.glsl>
+#include <minecraft:dynamictransforms.glsl>
+#include <minecraft:projection.glsl>
+#include <minecraft:globals.glsl>
 
-in vec3 Position;
-in vec4 Color;
-in vec2 UV0;
+layout(location = 0) in vec3 Position;
+layout(location = 1) in vec4 Color;
+layout(location = 2) in vec2 UV0;
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
-in ivec2 UV2;
+layout(location = 3) in ivec2 UV2;
 #endif
 
 #if !defined(IS_GUI) && !defined(IS_SEE_THROUGH)
 uniform sampler2D Sampler2;
-out float sphericalVertexDistance;
-out float cylindricalVertexDistance;
+layout(location = 0) out float sphericalVertexDistance;
+layout(location = 1) out float cylindricalVertexDistance;
 #endif
 
-out vec4 vertexColor;
-out vec2 texCoord0;
+layout(location = 2) out vec4 vertexColor;
+layout(location = 3) out vec2 texCoord0;
 
-out vec3 spinT0;
-out vec3 spinT1;
-out vec3 spinT2;
-out vec3 spinT3;
-out float spinFlip;
-out float spinScale;
+layout(location = 4) out vec3 spinT0;
+layout(location = 5) out vec3 spinT1;
+layout(location = 6) out vec3 spinT2;
+layout(location = 7) out vec3 spinT3;
+layout(location = 8) out float spinFlip;
+layout(location = 9) out float spinScale;
 
-out float fshEffectID;
-out vec4 fshBaseColor;
-out vec2 fshCharUV;
-out vec4 fshEffectColor;
-out vec4 fshExtrudeColor2;
-out vec4 fshExtrudeColor3;
-out vec4 fshEffectParams;
-out vec3 fshGlyphT0;
-out vec3 fshGlyphT1;
-out vec3 fshGlyphT2;
-out vec3 fshGlyphT3;
-out float fshDisplayAlpha;
+layout(location = 10) out float fshEffectID;
+layout(location = 11) out vec4 fshBaseColor;
+layout(location = 12) out vec2 fshCharUV;
+layout(location = 13) out vec4 fshEffectColor;
+layout(location = 14) out vec4 fshExtrudeColor2;
+layout(location = 15) out vec4 fshExtrudeColor3;
+layout(location = 16) out vec4 fshEffectParams;
+layout(location = 17) out vec3 fshGlyphT0;
+layout(location = 18) out vec3 fshGlyphT1;
+layout(location = 19) out vec3 fshGlyphT2;
+layout(location = 20) out vec3 fshGlyphT3;
+layout(location = 21) out float fshDisplayAlpha;
 
-#moj_import <minecraft:text_effects_utils.glsl>
+#include <minecraft:text_effects_utils.glsl>
 
 void main() {
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);

@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_SPLIT_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_SPLIT_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_SPLIT_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_SPLIT_EFFECT_GLSL
 
 // Split effect: cleanly cuts the glyph horizontally at vertical midpoint and
 // alternates the top half between the shifted-left position and the original
@@ -62,4 +62,4 @@ void applySplitEffect(vec2 uv,
     result = vec4(baseColor.rgb, a * baseColor.a);
 }
 
-#endif // TEXT_EFFECTS_26_2_SPLIT_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_SPLIT_EFFECT_GLSL

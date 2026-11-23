@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_WATER_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_WATER_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_WATER_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_WATER_EFFECT_GLSL
 
 // Water effect: fills the glyph interior with rising water up to a configurable
 // level, with a wavy animated surface and a light-to-dark depth gradient below.
@@ -75,4 +75,4 @@ void applyWaterEffect(vec2 uv,
     result = vec4(waterCol, currentA * effectColor.a);
 }
 
-#endif // TEXT_EFFECTS_26_2_WATER_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_WATER_EFFECT_GLSL

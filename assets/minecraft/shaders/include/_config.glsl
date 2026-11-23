@@ -14,7 +14,7 @@ TEXT_EFFECT_WITH_SHADOW(rgb(248, 248, 84)) {
 // Wavy (#F8F858) - Green
 TEXT_EFFECT_WITH_SHADOW(rgb(0xF8F858)) {
     apply_wavy();
-    apply_color(rgb(234, 234, 77));
+    apply_color(rgb(80, 255, 80));
 }
 
 // Rainbow (#F8F85C)

@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_HATCH_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_HATCH_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_HATCH_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_HATCH_EFFECT_GLSL
 
 // Hatch effect: animated diagonal hatching pattern overlaid on the glyph.
 // Requires text_data.glsl to be imported before this file.
@@ -44,4 +44,4 @@ void applyHatchEffect(vec2 uv,
     result = vec4(outColor, outAlpha);
 }
 
-#endif // TEXT_EFFECTS_26_2_HATCH_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_HATCH_EFFECT_GLSL

@@ -1,7 +1,7 @@
-#ifndef TEXT_EFFECTS_26_2_SPIN_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_SPIN_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_SPIN_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_SPIN_EFFECT_GLSL
 
-#moj_import <minecraft:text_data.glsl>
+#include <minecraft:text_data.glsl>
 
 void applySpinEffect(inout vec2 uv, vec3 t0, vec3 t1, vec3 t2, vec3 t3, float scale, float flip, vec2 originalUV, sampler2D texSampler) {
     if (scale >= 0.99 && flip <= 0.5) {
@@ -49,4 +49,4 @@ void applySpinEffect(inout vec2 uv, vec3 t0, vec3 t1, vec3 t2, vec3 t3, float sc
     uv.x = uvMin.x + targetNormX * uvSize.x;
 }
 
-#endif // TEXT_EFFECTS_26_2_SPIN_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_SPIN_EFFECT_GLSL

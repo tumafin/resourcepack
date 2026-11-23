@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_NOISE_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_NOISE_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_NOISE_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_NOISE_EFFECT_GLSL
 
 // Noise / Static effect: randomly displaces UV coordinates per pixel,
 // with step-quantized time so the noise changes in discrete frames.
@@ -45,4 +45,4 @@ void applyNoiseEffect(vec2 uv, vec4 baseColor, vec4 effectColor, vec4 effectPara
     result = vec4(baseColor.rgb * bright, a * baseColor.a);
 }
 
-#endif // TEXT_EFFECTS_26_2_NOISE_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_NOISE_EFFECT_GLSL

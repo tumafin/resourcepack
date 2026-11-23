@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_OUTLINE_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_OUTLINE_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_OUTLINE_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_OUTLINE_EFFECT_GLSL
 
 // Outline effect: renders a colored border around glyph edges via 8-direction sampling.
 // Requires text_data.glsl to be imported before this file.
@@ -60,4 +60,4 @@ void applyOutlineEffect(vec2 uv,
     }
 }
 
-#endif // TEXT_EFFECTS_26_2_OUTLINE_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_OUTLINE_EFFECT_GLSL

@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_EXTRUDE_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_EXTRUDE_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_EXTRUDE_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_EXTRUDE_EFFECT_GLSL
 
 // 3D Extrude (Depth Shadow) effect: stacks multiple shadow copies in the down-right
 // direction to create a pressed/extruded 3D appearance.
@@ -95,4 +95,4 @@ void applyExtrudeEffect(vec2 uv,
     discard;
 }
 
-#endif // TEXT_EFFECTS_26_2_EXTRUDE_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_EXTRUDE_EFFECT_GLSL

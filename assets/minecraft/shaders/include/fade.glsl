@@ -1,3 +1,6 @@
+#ifndef TEXT_EFFECTS_26_3_FADE_GLSL
+#define TEXT_EFFECTS_26_3_FADE_GLSL
+
 // Author: nattapat2871 (https://nattapat2871.me)
 void processFadeEffect(inout vec4 vertex, float speed) {
     if (speed <= 0.0) speed = 0.5;
@@ -14,3 +17,5 @@ void processFadeEffect(inout vec4 vertex, float speed) {
     
     finalize();
 }
+
+#endif // TEXT_EFFECTS_26_3_FADE_GLSL

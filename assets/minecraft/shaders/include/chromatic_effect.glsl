@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_CHROMATIC_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_CHROMATIC_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_CHROMATIC_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_CHROMATIC_EFFECT_GLSL
 
 // Chromatic Aberration effect: R channel offset left, B channel offset right,
 // composited additively (screen blend) for a color fringe look.
@@ -50,4 +50,4 @@ void applyChromaticEffect(vec2 uv, vec4 baseColor, vec4 effectColor, vec4 effect
     result = vec4(color, maxA * baseColor.a);
 }
 
-#endif // TEXT_EFFECTS_26_2_CHROMATIC_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_CHROMATIC_EFFECT_GLSL

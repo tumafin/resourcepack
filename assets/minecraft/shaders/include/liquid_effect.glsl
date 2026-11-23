@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_LIQUID_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_LIQUID_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_LIQUID_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_LIQUID_EFFECT_GLSL
 
 // Liquid Morph effect: smooth sin-based turbulence that displaces UV coordinates,
 // producing a slow organic liquid-like warp animation.
@@ -38,4 +38,4 @@ void applyLiquidEffect(vec2 uv, vec4 baseColor, vec4 effectColor, vec4 effectPar
     result = vec4(baseColor.rgb, a * baseColor.a);
 }
 
-#endif // TEXT_EFFECTS_26_2_LIQUID_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_LIQUID_EFFECT_GLSL

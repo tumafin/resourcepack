@@ -1,5 +1,5 @@
-#ifndef TEXT_EFFECTS_26_2_NEON_EFFECT_GLSL
-#define TEXT_EFFECTS_26_2_NEON_EFFECT_GLSL
+#ifndef TEXT_EFFECTS_26_3_NEON_EFFECT_GLSL
+#define TEXT_EFFECTS_26_3_NEON_EFFECT_GLSL
 
 // Neon effect: glowing glyph with a halo sampled from surrounding pixels.
 // Requires text_data.glsl to be imported before this file.
@@ -70,4 +70,4 @@ void applyNeonEffect(vec2 uv,
     }
 }
 
-#endif // TEXT_EFFECTS_26_2_NEON_EFFECT_GLSL
+#endif // TEXT_EFFECTS_26_3_NEON_EFFECT_GLSL

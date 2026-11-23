@@ -1,3 +1,6 @@
+#ifndef TEXT_EFFECTS_26_3_BLINKING_GLSL
+#define TEXT_EFFECTS_26_3_BLINKING_GLSL
+
 // Author: nattapat2871 (https://nattapat2871.me)
 void processBlinkingEffect(inout vec4 vertex, float speed) {
     applyProjection(vertex);
@@ -7,3 +10,5 @@ void processBlinkingEffect(inout vec4 vertex, float speed) {
     vertexColor = blink * get_lightmap_color();
     finalize();
 }
+
+#endif // TEXT_EFFECTS_26_3_BLINKING_GLSL
