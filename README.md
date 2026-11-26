@@ -3,8 +3,8 @@
 Официальный набор ресурсов сервера **TUMAFIN** для Minecraft Java Edition.
 Содержит текстуры, используемые на сервере.
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.2–26.3-green)
-![pack_format](https://img.shields.io/badge/pack__format-88–97-blue)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.3-green)
+![pack_format](https://img.shields.io/badge/pack__format-97-blue)
 
 ## 📦 Установка
 
