@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "tumafin:item/diamond_grappling_hook_no_rope"
+	}
+}

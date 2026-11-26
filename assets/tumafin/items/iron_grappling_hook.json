@@ -5,11 +5,11 @@
 		"index": 0,
 		"on_true": {
 			"type": "minecraft:model",
-			"model": "tumafin:item/grapple_cast"
+			"model": "tumafin:item/grappling_hook_cast"
 		},
 		"on_false": {
 			"type": "minecraft:model",
-			"model": "tumafin:item/grapple"
+			"model": "tumafin:item/iron_grappling_hook"
 		}
 	}
 }
