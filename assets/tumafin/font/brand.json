@@ -10,7 +10,7 @@
     {
       "type": "bitmap",
       "file": "tumafin:brand/logoBanner.png",
-      "ascent": 0,
+      "ascent": 24,
       "height": 48,
       "chars": ["\uE001"]
     },
