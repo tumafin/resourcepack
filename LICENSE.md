@@ -11,7 +11,6 @@ This project is a mixed-license repository. Different components are distributed
     This project includes third-party assets that are distributed under their own respective licenses or are included with explicit permission from their copyright holders. The full text of open-source licenses is available in the `LICENSES/` directory at the root of this repository.
 
     2.1 **Open-Source Third-Party Assets**
-    - **[Cheerful](https://modrinth.com/resourcepack/cheerful)** by Manchick is licensed under the **CC-BY-4.0** license. The full text can be found in `LICENSES/CC-BY-4.0.txt`.
     - **[Small Caps Font](https://modrinth.com/resourcepack/small-caps)** by Freties is licensed under the **MIT** license. The full text can be found in `LICENSES/MIT.txt`.
     - **[Asylum Notes Font](https://modrinth.com/resourcepack/asylum-notes)** by Xllifi is licensed under the **CC-BY-4.0** license. The full text can be found in `LICENSES/CC-BY-4.0.txt`.
     - **[TheSalt's Text Effects](https://modrinth.com/resourcepack/thesalts-text-effects)** by TheSalts is licensed under the **MIT** license. The full text can be found in `LICENSES/MIT.txt`.
